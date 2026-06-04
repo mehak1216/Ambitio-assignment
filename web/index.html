@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ambitio Memo Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="topbar-kicker">Ambitio submission</p>
+          <p class="topbar-title">Grounded document drafting system</p>
+        </div>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a href="/docs">Docs</a>
+          <a href="/api/health">Health</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Ambitio assessment submission</p>
+          <h1>Grounded drafting from source documents</h1>
+          <p class="lede">
+            Paste source records, upload scans, and review the evidence log that supports each draft.
+          </p>
+          <div class="hero-actions">
+            <a class="button-link" href="/docs">Open reviewer docs</a>
+            <a class="button-link secondary-link" href="/api/health">Check server</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <p class="hero-card-label">Workflow</p>
+          <ul class="hero-list">
+            <li>Ingest legal-style source files</li>
+            <li>Retrieve grounded evidence passages</li>
+            <li>Generate a memo with inspectable support</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="status-strip" aria-label="Workflow highlights">
+        <article class="status-item">
+          <span class="status-label">Document processing</span>
+          <strong>Text, PDF, and OCR-ready uploads</strong>
+        </article>
+        <article class="status-item">
+          <span class="status-label">Drafting style</span>
+          <strong>Evidence-backed internal memo</strong>
+        </article>
+        <article class="status-item">
+          <span class="status-label">Improvement loop</span>
+          <strong>Reusable edit memory</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Source documents</h2>
+            <p class="section-note" id="docSummary">0 documents loaded.</p>
+          </div>
+          <div class="actions-inline">
+            <label class="file-button">
+              <input id="filePicker" type="file" multiple />
+              Upload files
+            </label>
+            <button id="addDoc" type="button">Add document</button>
+          </div>
+        </div>
+        <div id="docs"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head compact">
+          <div>
+            <h2>Draft task</h2>
+            <p class="section-note">State the memo you want the system to prepare.</p>
+          </div>
+        </div>
+        <label class="sr-only" for="task">Draft task</label>
+        <textarea id="task" rows="4">Prepare a grounded internal memo summarizing the notice, payment status, and any uncertainty.</textarea>
+        <div class="actions">
+          <button id="generate" type="button">Generate memo</button>
+          <button id="demo" type="button" class="secondary">Run demo</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-head compact">
+            <div>
+              <h2>Draft</h2>
+              <p class="section-note">Generated output, ready for review or export.</p>
+            </div>
+            <button id="copyDraft" type="button" class="secondary">Copy</button>
+          </div>
+          <textarea id="output" rows="22" spellcheck="false" readonly></textarea>
+        </article>
+        <article class="panel">
+          <div class="panel-head compact">
+            <div>
+              <h2>Evidence / Feedback</h2>
+              <p class="section-note">Inspect the supporting evidence and runtime report.</p>
+            </div>
+          </div>
+          <pre id="report">{}</pre>
+        </article>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

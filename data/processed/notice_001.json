@@ -1,0 +1,52 @@
+{
+  "document_id": "notice_001",
+  "source_path": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\sample_docs\\notice_001.txt",
+  "file_type": "txt",
+  "raw_text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.\n\n",
+  "normalized_text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.",
+  "structured": {
+    "source_name": "notice_001.txt",
+    "title": "NOTICE OF DEMAND",
+    "dates": [
+      "12-03-2025"
+    ],
+    "case_or_file_numbers": [
+      "72",
+      "A-1748/24"
+    ],
+    "key_value_pairs": [
+      {
+        "field": "File",
+        "value": "A-1748/24"
+      },
+      {
+        "field": "Date",
+        "value": "12-03-2025"
+      },
+      {
+        "field": "To",
+        "value": "Mr. Ravi Kumar"
+      },
+      {
+        "field": "Address",
+        "value": "12 Lake View Road, Pune"
+      },
+      {
+        "field": "Outstanding amount noted in the file",
+        "value": "72,000 INR."
+      }
+    ],
+    "warnings": []
+  },
+  "chunks": [
+    {
+      "document_id": "notice_001",
+      "chunk_id": "notice_001-c001",
+      "text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.",
+      "page": null,
+      "section": "NOTICE OF DEMAND",
+      "confidence": 1.0
+    }
+  ],
+  "warnings": []
+}

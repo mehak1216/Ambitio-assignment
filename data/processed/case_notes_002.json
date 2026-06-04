@@ -1,0 +1,36 @@
+{
+  "document_id": "case_notes_002",
+  "source_path": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\sample_docs\\case_notes_002.txt",
+  "file_type": "txt",
+  "raw_text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.\n\n",
+  "normalized_text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.",
+  "structured": {
+    "source_name": "case_notes_002.txt",
+    "title": "CASE NOTES",
+    "dates": [
+      "15/03/2025"
+    ],
+    "case_or_file_numbers": [
+      "A-1748/24",
+      "NOTES"
+    ],
+    "key_value_pairs": [
+      {
+        "field": "Ref",
+        "value": "A-1748/24"
+      }
+    ],
+    "warnings": []
+  },
+  "chunks": [
+    {
+      "document_id": "case_notes_002",
+      "chunk_id": "case_notes_002-c001",
+      "text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.",
+      "page": null,
+      "section": "CASE NOTES",
+      "confidence": 1.0
+    }
+  ],
+  "warnings": []
+}

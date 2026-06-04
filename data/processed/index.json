@@ -1,0 +1,204 @@
+{
+  "documents": [
+    {
+      "document_id": "case_notes_002",
+      "source_path": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\sample_docs\\case_notes_002.txt",
+      "file_type": "txt",
+      "raw_text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.\n\n",
+      "normalized_text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.",
+      "structured": {
+        "source_name": "case_notes_002.txt",
+        "title": "CASE NOTES",
+        "dates": [
+          "15/03/2025"
+        ],
+        "case_or_file_numbers": [
+          "A-1748/24",
+          "NOTES"
+        ],
+        "key_value_pairs": [
+          {
+            "field": "Ref",
+            "value": "A-1748/24"
+          }
+        ],
+        "warnings": []
+      },
+      "chunks": [
+        {
+          "document_id": "case_notes_002",
+          "chunk_id": "case_notes_002-c001",
+          "text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.",
+          "page": null,
+          "section": "CASE NOTES",
+          "confidence": 1.0
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "document_id": "notice_001",
+      "source_path": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\sample_docs\\notice_001.txt",
+      "file_type": "txt",
+      "raw_text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.\n\n",
+      "normalized_text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.",
+      "structured": {
+        "source_name": "notice_001.txt",
+        "title": "NOTICE OF DEMAND",
+        "dates": [
+          "12-03-2025"
+        ],
+        "case_or_file_numbers": [
+          "72",
+          "A-1748/24"
+        ],
+        "key_value_pairs": [
+          {
+            "field": "File",
+            "value": "A-1748/24"
+          },
+          {
+            "field": "Date",
+            "value": "12-03-2025"
+          },
+          {
+            "field": "To",
+            "value": "Mr. Ravi Kumar"
+          },
+          {
+            "field": "Address",
+            "value": "12 Lake View Road, Pune"
+          },
+          {
+            "field": "Outstanding amount noted in the file",
+            "value": "72,000 INR."
+          }
+        ],
+        "warnings": []
+      },
+      "chunks": [
+        {
+          "document_id": "notice_001",
+          "chunk_id": "notice_001-c001",
+          "text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.",
+          "page": null,
+          "section": "NOTICE OF DEMAND",
+          "confidence": 1.0
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "chunks": [
+    {
+      "document_id": "case_notes_002",
+      "chunk_id": "case_notes_002-c001",
+      "text": "CASE NOTES\nRef: A-1748/24\n\n- Meeting summary, 15/03/2025: landlord wants a short internal memo before sending any follow-up.\n- There is uncertainty around the exact late fee calculation.\n- One scanned page says \"paid partly\" but the number is illegible.\n- Ask: confirm whether the memo should mention the promised payment date.",
+      "page": null,
+      "section": "CASE NOTES",
+      "confidence": 1.0
+    },
+    {
+      "document_id": "notice_001",
+      "chunk_id": "notice_001-c001",
+      "text": "NOTICE OF DEMAND\nFile: A-1748/24\n\nDate: 12-03-2025\n\nTo: Mr. Ravi Kumar\nAddress: 12 Lake View Road, Pune\n\nThe tenant has failed to pay rent for January 2025 and February 2025.\nOutstanding amount noted in the file: 72,000 INR.\n\nTelephone note:\nphone call on 14/03 - tenant said payment was \"likely by the 20th\".\n\nSome handwriting at the margin is unclear.",
+      "page": null,
+      "section": "NOTICE OF DEMAND",
+      "confidence": 1.0
+    }
+  ],
+  "avg_chunk_len": 54.0,
+  "document_frequency": {
+    "wants": 1,
+    "internal": 1,
+    "around": 1,
+    "a": 1,
+    "uncertainty": 1,
+    "follow-up": 1,
+    "one": 1,
+    "case": 1,
+    "ask": 1,
+    "is": 2,
+    "15/03/2025": 1,
+    "should": 1,
+    "short": 1,
+    "scanned": 1,
+    "a-1748/24": 2,
+    "the": 2,
+    "summary": 1,
+    "calculation": 1,
+    "says": 1,
+    "fee": 1,
+    "exact": 1,
+    "there": 1,
+    "sending": 1,
+    "partly": 1,
+    "ref": 1,
+    "before": 1,
+    "confirm": 1,
+    "illegible": 1,
+    "mention": 1,
+    "promised": 1,
+    "memo": 1,
+    "payment": 2,
+    "number": 1,
+    "date": 2,
+    "but": 1,
+    "whether": 1,
+    "any": 1,
+    "meeting": 1,
+    "notes": 1,
+    "page": 1,
+    "late": 1,
+    "paid": 1,
+    "landlord": 1,
+    "file": 1,
+    "14/03": 1,
+    "notice": 1,
+    "some": 1,
+    "amount": 1,
+    "12": 1,
+    "kumar": 1,
+    "telephone": 1,
+    "was": 1,
+    "likely": 1,
+    "000": 1,
+    "20th": 1,
+    "in": 1,
+    "at": 1,
+    "noted": 1,
+    "view": 1,
+    "tenant": 1,
+    "phone": 1,
+    "to": 1,
+    "outstanding": 1,
+    "said": 1,
+    "address": 1,
+    "mr": 1,
+    "72": 1,
+    "of": 1,
+    "lake": 1,
+    "handwriting": 1,
+    "road": 1,
+    "and": 1,
+    "pune": 1,
+    "demand": 1,
+    "margin": 1,
+    "by": 1,
+    "has": 1,
+    "rent": 1,
+    "call": 1,
+    "unclear": 1,
+    "ravi": 1,
+    "failed": 1,
+    "pay": 1,
+    "12-03-2025": 1,
+    "inr": 1,
+    "on": 1,
+    "2025": 1,
+    "february": 1,
+    "note": 1,
+    "january": 1,
+    "for": 1
+  }
+}

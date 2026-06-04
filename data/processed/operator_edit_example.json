@@ -1,0 +1,26 @@
+{
+  "document_id": "operator_edit_example",
+  "source_path": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\sample_docs\\operator_edit_example.md",
+  "file_type": "md",
+  "raw_text": "# Draft Memo\n\n## Purpose\nThis memo is a first-pass, evidence-backed summary generated from the supplied documents and retrieved passages.\n\n## Supported facts\n- Sample fact sentence. [sample:sample-c001]\n\n## Open questions\n- Highlight what remains uncertain before circulation.\n- The available documents do not flag any obvious unresolved items.\n\n## Evidence log\n- `sample/sample-c001` score=1.20 terms=sample\n  - Sample evidence excerpt.\n\n",
+  "normalized_text": "# Draft Memo\n\n## Purpose\nThis memo is a first-pass, evidence-backed summary generated from the supplied documents and retrieved passages.\n\n## Supported facts\n- Sample fact sentence. [sample:sample-c001]\n\n## Open questions\n- Highlight what remains uncertain before circulation.\n- The available documents do not flag any obvious unresolved items.\n\n## Evidence log\n- `sample/sample-c001` score=1.20 terms=sample\n- Sample evidence excerpt.",
+  "structured": {
+    "source_name": "operator_edit_example.md",
+    "title": "Draft Memo",
+    "dates": [],
+    "case_or_file_numbers": [],
+    "key_value_pairs": [],
+    "warnings": []
+  },
+  "chunks": [
+    {
+      "document_id": "operator_edit_example",
+      "chunk_id": "operator_edit_example-c001",
+      "text": "# Draft Memo\n\n## Purpose\nThis memo is a first-pass, evidence-backed summary generated from the supplied documents and retrieved passages.\n\n## Supported facts\n- Sample fact sentence. [sample:sample-c001]\n\n## Open questions\n- Highlight what remains uncertain before circulation.\n- The available documents do not flag any obvious unresolved items.\n\n## Evidence log\n- `sample/sample-c001` score=1.20 terms=sample\n- Sample evidence excerpt.",
+      "page": null,
+      "section": "Draft Memo",
+      "confidence": 1.0
+    }
+  ],
+  "warnings": []
+}

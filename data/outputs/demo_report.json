@@ -1,0 +1,30 @@
+{
+  "processed_documents": 2,
+  "processed_chunks": 2,
+  "baseline_output": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\outputs\\baseline_memo.md",
+  "improved_output": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\outputs\\improved_memo.md",
+  "memory_path": "C:\\Users\\hp\\Desktop\\ambitio assignment\\data\\feedback\\edit_memory.jsonl",
+  "stored_rules": [
+    {
+      "source": "## Purpose\nThis memo is a first-pass, evidence-backed summary generated from the supplied documents and retrieved passages.",
+      "target": "## Purpose\nThis memo is a first-pass, evidence-backed summary grounded in the supplied documents and retrieved passages.",
+      "task_terms": [
+        "prepare",
+        "a",
+        "grounded",
+        "internal",
+        "memo",
+        "summarizing",
+        "the",
+        "notice",
+        "payment",
+        "status",
+        "and",
+        "any",
+        "uncertainty"
+      ],
+      "confidence": 0.9382716049382716
+    }
+  ],
+  "rule_count": 1
+}

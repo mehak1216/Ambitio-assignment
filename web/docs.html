@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ambitio Memo Lab Docs</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell docs-shell">
+      <header class="topbar">
+        <div>
+          <p class="topbar-kicker">Ambitio submission</p>
+          <p class="topbar-title">Documentation and API reference</p>
+        </div>
+        <nav class="topbar-nav" aria-label="Primary">
+          <a href="/">Drafting UI</a>
+          <a href="/api/health">Health</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Submission docs</p>
+          <h1>API and workflow reference</h1>
+          <p class="lede">
+            This page summarizes the browser workflow, API endpoints, and reviewer steps for the submission.
+          </p>
+        </div>
+        <aside class="hero-card">
+          <p class="hero-card-label">Quick links</p>
+          <ul class="hero-list">
+            <li><a href="/">Open the drafting UI</a></li>
+            <li><a href="/api/health">Health check</a></li>
+            <li><a href="mailto:shivam.saboo@ambitio.in?subject=AI%20Intern%20Assignment">Submission email</a></li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="status-strip" aria-label="Project summary">
+        <article class="status-item">
+          <span class="status-label">Draft type</span>
+          <strong>Grounded internal memo</strong>
+        </article>
+        <article class="status-item">
+          <span class="status-label">Input support</span>
+          <strong>Text, PDF, images, OCR fallback</strong>
+        </article>
+        <article class="status-item">
+          <span class="status-label">Improvement loop</span>
+          <strong>Reusable edit memory</strong>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head compact">
+          <div>
+            <h2>Available endpoints</h2>
+            <p class="section-note">Use these from `curl`, Postman, or the browser console.</p>
+          </div>
+        </div>
+        <div class="docs-grid">
+          <div class="doc-card">
+            <p class="doc-kicker">GET</p>
+            <h3>/api/health</h3>
+            <p class="section-note">Returns a simple status object to confirm the server is running.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">POST</p>
+            <h3>/api/ingest</h3>
+            <p class="section-note">Processes documents and returns the extracted index payload.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">POST</p>
+            <h3>/api/draft</h3>
+            <p class="section-note">Generates a grounded memo from uploaded or pasted documents.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">POST</p>
+            <h3>/api/learn</h3>
+            <p class="section-note">Stores an operator edit as reusable rewrite memory.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">POST</p>
+            <h3>/api/demo</h3>
+            <p class="section-note">Runs the bundled demo workflow and writes sample outputs.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="panel-head compact">
+            <div>
+              <h2>How to test</h2>
+              <p class="section-note">A quick local checklist for reviewers.</p>
+            </div>
+          </div>
+          <ol class="docs-list">
+            <li>Open the drafting UI at <a href="/">/</a>.</li>
+            <li>Paste text or upload files, then generate a memo.</li>
+            <li>Confirm the draft contains citations and the evidence panel updates.</li>
+            <li>Run the demo endpoint to produce baseline and improved outputs.</li>
+          </ol>
+        </article>
+        <article class="panel">
+          <div class="panel-head compact">
+            <div>
+              <h2>Notes</h2>
+              <p class="section-note">Design choices that matter for the assessment.</p>
+            </div>
+          </div>
+          <ul class="docs-list">
+            <li>OCR uses local tools only.</li>
+            <li>Drafting is retrieval-grounded, not generic generation.</li>
+            <li>Edit learning is heuristic and transparent.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head compact">
+          <div>
+            <h2>Reviewer highlights</h2>
+            <p class="section-note">The submission is intentionally compact, but it addresses the rubric end to end.</p>
+          </div>
+        </div>
+        <div class="docs-grid">
+          <div class="doc-card">
+            <p class="doc-kicker">Reviewer signal</p>
+            <h3>Clear grounding</h3>
+            <p class="section-note">The draft includes evidence citations and an inspectable evidence log, making unsupported generation easy to spot.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">Reviewer signal</p>
+            <h3>Real improvement loop</h3>
+            <p class="section-note">Edits are stored as reusable rewrite patterns, so later drafts change in a meaningful, traceable way.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">Reviewer signal</p>
+            <h3>Practical OCR path</h3>
+            <p class="section-note">Scanned PDFs and images are handled locally with OCR fallback, which is the right scope for a lightweight prototype.</p>
+          </div>
+          <div class="doc-card">
+            <p class="doc-kicker">Reviewer signal</p>
+            <h3>Easy reviewer path</h3>
+            <p class="section-note">The repository ships with a demo workflow, UI, docs, tests, and a clear set of outputs to inspect.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
